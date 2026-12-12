@@ -1,0 +1,20 @@
+{
+  "name": "airjs-lib",
+  "version": "1.0.0",
+  "description": "Now you can install air in JS!",
+  "homepage": "https://github.com/bernardo58247/air-js#readme",
+  "bugs": {
+    "url": "https://github.com/bernardo58247/air-js/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/bernardo58247/air-js.git"
+  },
+  "license": "MIT",
+  "author": "bernardo58147",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
